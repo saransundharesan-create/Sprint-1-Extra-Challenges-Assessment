@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sprint 1: Extra Challenges - Grid Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Dynamic Grid Management Dashboard</h1>
+    </header>
+
+    <main>
+        <section class="controls-container" aria-label="Grid Controls">
+            
+            <div class="control-group">
+                <label for="column-count-input">Number of Columns:</label>
+                <input type="number" id="column-count-input" min="1" max="12" value="3">
+                <div class="btn-group">
+                    <button id="btn-add-col" aria-label="Add Column">+</button>
+                    <button id="btn-remove-col" aria-label="Remove Column">-</button>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="grid-container" class="grid-layout">
+            
+            <div class="grid-column" data-index="0" draggable="true">
+                <div class="column-header">
+                    <h3 class="column-title">Column 1</h3>
+                    <button class="btn-edit">Edit</button>
+                </div>
+                
+                <div class="edit-panel hidden">
+                    <div class="input-field">
+                        <label>Title:</label>
+                        <input type="text" class="edit-title-input" value="Column 1">
+                    </div>
+                    
+                    <div class="input-field">
+                        <label>Order Index:</label>
+                        <input type="number" class="edit-order-input" min="0" value="0">
+                    </div>
+
+                    <div class="input-field">
+                        <label>Background Color:</label>
+                        <input type="text" class="edit-color-input" placeholder="#ffffff or blue">
+                        
+                        <div class="color-swatches">
+                            <span class="swatch" style="background-color: #ff5733;" data-color="#ff5733"></span>
+                            <span class="swatch" style="background-color: #33ff57;" data-color="#33ff57"></span>
+                            <span class="swatch" style="background-color: #3357ff;" data-color="#3357ff"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column-content">
+                    <p>Column content goes here...</p>
+                </div>
+            </div>
+
+            <div class="grid-column" data-index="1" draggable="true">
+                <div class="column-header">
+                    <h3 class="column-title">Column 2</h3>
+                    <button class="btn-edit">Edit</button>
+                </div>
+                
+                <div class="edit-panel hidden">
+                    <div class="input-field">
+                        <label>Title:</label>
+                        <input type="text" class="edit-title-input" value="Column 2">
+                    </div>
+                    <div class="input-field">
+                        <label>Order Index:</label>
+                        <input type="number" class="edit-order-input" min="0" value="1">
+                    </div>
+                    <div class="input-field">
+                        <label>Background Color:</label>
+                        <input type="text" class="edit-color-input" placeholder="#ffffff or blue">
+                    </div>
+                </div>
+
+                <div class="column-content">
+                    <p>Column content goes here...</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
